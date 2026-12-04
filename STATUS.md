@@ -1,48 +1,48 @@
 # Watchtower status
 
-YEAHDOGS site monitor. Updated 2026-12-02T23:59:12.633Z.
+YEAHDOGS site monitor. Updated 2026-12-04T00:55:25.750Z.
 Source: live discovery of the YEAHDOGS org — 39 site(s) with Pages enabled right now.
 
 | Site | URL | Status | Since | Last check | Failing checks |
 |------|-----|--------|-------|------------|----------------|
-| .dog | https://yeahdogs.github.io/.dog/ | 🟢 UP | 2026-09-12T12:42:21.629Z | 2026-12-02T23:59:12.633Z | — |
-| 40 | https://yeahdogs.github.io/40/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-02T23:59:12.633Z | — |
-| bakery | https://yeahdogs.github.io/bakery/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-02T23:59:12.633Z | — |
-| calculator | https://yeahdogs.github.io/calculator/ | 🟢 UP | 2026-09-23T05:36:00.564Z | 2026-12-02T23:59:12.633Z | — |
-| castle | https://yeahdogs.github.io/castle/ | 🟢 UP | 2026-09-10T18:11:55.248Z | 2026-12-02T23:59:12.633Z | — |
-| castle-os | https://yeahdogs.github.io/castle-os/ | 🟢 UP | 2026-09-11T13:21:16.252Z | 2026-12-02T23:59:12.633Z | — |
-| chains | https://yeahdogs.github.io/chains/ | 🟢 UP | 2026-09-11T13:21:16.252Z | 2026-12-02T23:59:12.633Z | — |
-| cups | https://cups.dogs.red/ | 🟢 UP | 2026-09-29T01:33:08.865Z | 2026-12-02T23:59:12.633Z | — |
-| demo | https://yeahdogs.github.io/demo/ | 🟢 UP | 2026-11-02T00:23:29.753Z | 2026-12-02T23:59:12.633Z | — |
-| doomscroll | https://yeahdogs.github.io/doomscroll/ | 🟢 UP | 2026-10-17T01:08:58.919Z | 2026-12-02T23:59:12.633Z | — |
-| firehose | https://yeahdogs.github.io/firehose/ | 🟢 UP | 2026-09-17T17:58:56.114Z | 2026-12-02T23:59:12.633Z | — |
-| forge | https://yeahdogs.github.io/forge/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-02T23:59:12.633Z | — |
-| grasshopper | https://grasshopper.dogs.red/ | 🟢 UP | 2026-10-08T21:06:06.811Z | 2026-12-02T23:59:12.633Z | — |
-| gun | https://yeahdogs.github.io/gun/ | 🟢 UP | 2026-10-17T23:49:58.136Z | 2026-12-02T23:59:12.633Z | — |
-| icecream | https://yeahdogs.github.io/icecream/ | 🟢 UP | 2026-09-09T19:39:36.427Z | 2026-12-02T23:59:12.633Z | — |
-| id | https://yeahdogs.github.io/id/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-02T23:59:12.633Z | — |
-| midnight | https://yeahdogs.github.io/midnight/ | 🟢 UP | 2026-11-29T13:00:14.968Z | 2026-12-02T23:59:12.633Z | — |
-| mirror | https://yeahdogs.github.io/mirror/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-02T23:59:12.633Z | — |
-| news | https://yeahdogs.github.io/news/ | 🟢 UP | 2026-10-23T13:10:06.639Z | 2026-12-02T23:59:12.633Z | — |
-| paper | https://yeahdogs.github.io/paper/ | 🟢 UP | 2026-09-13T09:15:17.301Z | 2026-12-02T23:59:12.633Z | — |
-| pay | https://yeahdogs.github.io/pay/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-02T23:59:12.633Z | — |
-| phoenix | https://yeahdogs.github.io/phoenix/ | 🔴 DOWN | 2026-11-15T07:38:01.785Z | 2026-12-02T23:59:12.633Z | http |
-| playback | https://yeahdogs.github.io/playback/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-02T23:59:12.633Z | — |
-| printer | https://yeahdogs.github.io/printer/ | 🟢 UP | 2026-09-21T20:50:48.923Z | 2026-12-02T23:59:12.633Z | — |
-| printshop | https://yeahdogs.github.io/printshop/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-02T23:59:12.633Z | — |
-| proof | https://yeahdogs.github.io/proof/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-02T23:59:12.633Z | — |
-| radio | https://radio.dogs.red/ | 🟢 UP | 2026-09-29T01:33:08.865Z | 2026-12-02T23:59:12.633Z | — |
-| remote | https://yeahdogs.github.io/remote/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-02T23:59:12.633Z | — |
-| rock | https://yeahdogs.github.io/rock/ | 🟢 UP | 2026-10-17T23:49:58.136Z | 2026-12-02T23:59:12.633Z | — |
-| sampler | https://yeahdogs.github.io/sampler/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-02T23:59:12.633Z | — |
-| scrub | https://yeahdogs.github.io/scrub/ | 🟢 UP | 2026-09-25T07:16:31.654Z | 2026-12-02T23:59:12.633Z | — |
-| shiftwork | https://shiftwork.dogs.red/ | 🟢 UP | 2026-09-29T01:33:08.865Z | 2026-12-02T23:59:12.633Z | — |
-| toolbox | https://toolbox.dogs.red/ | 🔴 DOWN | 2026-09-22T21:50:55.035Z | 2026-12-02T23:59:12.633Z | http |
-| tower | https://yeahdogs.github.io/tower/ | 🟢 UP | 2026-10-23T07:07:25.966Z | 2026-12-02T23:59:12.633Z | — |
-| tv | https://yeahdogs.github.io/tv/ | 🟢 UP | 2026-09-21T20:50:48.923Z | 2026-12-02T23:59:12.633Z | — |
-| walkthru | https://yeahdogs.github.io/walkthru/ | 🟢 UP | 2026-10-23T13:10:06.639Z | 2026-12-02T23:59:12.633Z | — |
-| watchtower | https://yeahdogs.github.io/watchtower/ | 🟢 UP | 2026-09-10T09:25:39.369Z | 2026-12-02T23:59:12.633Z | — |
-| wax | https://yeahdogs.github.io/wax/ | 🟢 UP | 2026-09-13T09:15:17.301Z | 2026-12-02T23:59:12.633Z | — |
-| yeahdogs.github.io | https://yeahdogs.github.io/ | 🟢 UP | 2026-09-09T22:09:18.265Z | 2026-12-02T23:59:12.633Z | — |
+| .dog | https://yeahdogs.github.io/.dog/ | 🟢 UP | 2026-09-12T12:42:21.629Z | 2026-12-04T00:55:25.750Z | — |
+| 40 | https://yeahdogs.github.io/40/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-04T00:55:25.750Z | — |
+| bakery | https://yeahdogs.github.io/bakery/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-04T00:55:25.750Z | — |
+| calculator | https://yeahdogs.github.io/calculator/ | 🟢 UP | 2026-09-23T05:36:00.564Z | 2026-12-04T00:55:25.750Z | — |
+| castle | https://yeahdogs.github.io/castle/ | 🟢 UP | 2026-09-10T18:11:55.248Z | 2026-12-04T00:55:25.750Z | — |
+| castle-os | https://yeahdogs.github.io/castle-os/ | 🟢 UP | 2026-09-11T13:21:16.252Z | 2026-12-04T00:55:25.750Z | — |
+| chains | https://yeahdogs.github.io/chains/ | 🟢 UP | 2026-09-11T13:21:16.252Z | 2026-12-04T00:55:25.750Z | — |
+| cups | https://cups.dogs.red/ | 🟢 UP | 2026-09-29T01:33:08.865Z | 2026-12-04T00:55:25.750Z | — |
+| demo | https://yeahdogs.github.io/demo/ | 🟢 UP | 2026-11-02T00:23:29.753Z | 2026-12-04T00:55:25.750Z | — |
+| doomscroll | https://yeahdogs.github.io/doomscroll/ | 🟢 UP | 2026-10-17T01:08:58.919Z | 2026-12-04T00:55:25.750Z | — |
+| firehose | https://yeahdogs.github.io/firehose/ | 🟢 UP | 2026-09-17T17:58:56.114Z | 2026-12-04T00:55:25.750Z | — |
+| forge | https://yeahdogs.github.io/forge/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-04T00:55:25.750Z | — |
+| grasshopper | https://grasshopper.dogs.red/ | 🟢 UP | 2026-10-08T21:06:06.811Z | 2026-12-04T00:55:25.750Z | — |
+| gun | https://yeahdogs.github.io/gun/ | 🟢 UP | 2026-10-17T23:49:58.136Z | 2026-12-04T00:55:25.750Z | — |
+| icecream | https://yeahdogs.github.io/icecream/ | 🟢 UP | 2026-09-09T19:39:36.427Z | 2026-12-04T00:55:25.750Z | — |
+| id | https://yeahdogs.github.io/id/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-04T00:55:25.750Z | — |
+| midnight | https://yeahdogs.github.io/midnight/ | 🟢 UP | 2026-11-29T13:00:14.968Z | 2026-12-04T00:55:25.750Z | — |
+| mirror | https://yeahdogs.github.io/mirror/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-04T00:55:25.750Z | — |
+| news | https://yeahdogs.github.io/news/ | 🟢 UP | 2026-10-23T13:10:06.639Z | 2026-12-04T00:55:25.750Z | — |
+| paper | https://yeahdogs.github.io/paper/ | 🟢 UP | 2026-09-13T09:15:17.301Z | 2026-12-04T00:55:25.750Z | — |
+| pay | https://yeahdogs.github.io/pay/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-04T00:55:25.750Z | — |
+| phoenix | https://yeahdogs.github.io/phoenix/ | 🔴 DOWN | 2026-11-15T07:38:01.785Z | 2026-12-04T00:55:25.750Z | http |
+| playback | https://yeahdogs.github.io/playback/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-04T00:55:25.750Z | — |
+| printer | https://yeahdogs.github.io/printer/ | 🟢 UP | 2026-09-21T20:50:48.923Z | 2026-12-04T00:55:25.750Z | — |
+| printshop | https://yeahdogs.github.io/printshop/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-04T00:55:25.750Z | — |
+| proof | https://yeahdogs.github.io/proof/ | 🟢 UP | 2026-09-10T14:07:37.223Z | 2026-12-04T00:55:25.750Z | — |
+| radio | https://radio.dogs.red/ | 🟢 UP | 2026-09-29T01:33:08.865Z | 2026-12-04T00:55:25.750Z | — |
+| remote | https://yeahdogs.github.io/remote/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-04T00:55:25.750Z | — |
+| rock | https://yeahdogs.github.io/rock/ | 🟢 UP | 2026-10-17T23:49:58.136Z | 2026-12-04T00:55:25.750Z | — |
+| sampler | https://yeahdogs.github.io/sampler/ | 🟢 UP | 2026-09-11T10:25:36.698Z | 2026-12-04T00:55:25.750Z | — |
+| scrub | https://yeahdogs.github.io/scrub/ | 🟢 UP | 2026-09-25T07:16:31.654Z | 2026-12-04T00:55:25.750Z | — |
+| shiftwork | https://shiftwork.dogs.red/ | 🟢 UP | 2026-09-29T01:33:08.865Z | 2026-12-04T00:55:25.750Z | — |
+| toolbox | https://toolbox.dogs.red/ | 🔴 DOWN | 2026-09-22T21:50:55.035Z | 2026-12-04T00:55:25.750Z | http |
+| tower | https://yeahdogs.github.io/tower/ | 🟢 UP | 2026-10-23T07:07:25.966Z | 2026-12-04T00:55:25.750Z | — |
+| tv | https://yeahdogs.github.io/tv/ | 🟢 UP | 2026-09-21T20:50:48.923Z | 2026-12-04T00:55:25.750Z | — |
+| walkthru | https://yeahdogs.github.io/walkthru/ | 🟢 UP | 2026-10-23T13:10:06.639Z | 2026-12-04T00:55:25.750Z | — |
+| watchtower | https://yeahdogs.github.io/watchtower/ | 🟢 UP | 2026-09-10T09:25:39.369Z | 2026-12-04T00:55:25.750Z | — |
+| wax | https://yeahdogs.github.io/wax/ | 🟢 UP | 2026-09-13T09:15:17.301Z | 2026-12-04T00:55:25.750Z | — |
+| yeahdogs.github.io | https://yeahdogs.github.io/ | 🟢 UP | 2026-09-09T22:09:18.265Z | 2026-12-04T00:55:25.750Z | — |
 
 Alerts: a GitHub issue opens only when a site goes from UP to DOWN, and auto-closes on recovery. No per-run emails, no repeat alerts while a site stays down.
